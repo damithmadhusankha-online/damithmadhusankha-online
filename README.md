@@ -5,7 +5,7 @@
 
 <!-- ⚡ Typing Animation (UPDATED) -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00FFAA&size=28&center=true&vCenter=true&width=750&lines=Ethical+Hacker;Software+Engineer;AI+Engineer;Digital+Creator;Founder+of+Nexora;Building+Security+%26+AI+Tools" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FFAA&size=28&center=true&vCenter=true&width=750&lines=Ethical+Hacker;Software+Engineer;AI+Engineer;Digital+Creator;Founder+of+NebultaX;Building+Security+%26+AI+Tools" />
 </p>
 
 <!-- 👁️ Visitor Counter -->
